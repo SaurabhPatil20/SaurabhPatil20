@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00f3ff" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#bd00ff" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#ff007f" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ff007f" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .runner {
+      animation: slidePulse 4s ease-in-out infinite alternate;
+    }
+    @keyframes slidePulse {
+      0% { transform: translateX(-340px); }
+      100% { transform: translateX(340px); }
+    }
+  </style>
+  <line x1="40" y1="14" x2="1160" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
+  <polygon points="585,8 615,8 623,14 615,20 585,20 577,14" fill="#090a12" stroke="#00f3ff" stroke-width="1.5"/>
+  <g class="runner" filter="url(#divGlow)">
+    <rect x="560" y="12" width="80" height="4" rx="2" fill="#00f3ff"/>
+  </g>
+</svg>
