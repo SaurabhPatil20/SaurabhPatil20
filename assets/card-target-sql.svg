@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="100%">
+  <defs>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080a16"/>
+      <stop offset="100%" stop-color="#0d0622"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff"/>
+      <stop offset="100%" stop-color="#7b2cbf"/>
+    </linearGradient>
+    <filter id="cGlow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace; }
+    .sans { font-family: 'Orbitron', 'Rajdhani', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .dot { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <polygon points="20,8 560,8 572,20 572,210 560,222 20,222 8,210 8,20"
+           fill="url(#cardBg1)" stroke="#00f3ff" stroke-opacity="0.5" stroke-width="1.5"/>
+  <polyline points="8,46 8,20 20,8 54,8" fill="none" stroke="#00f3ff" stroke-width="3" filter="url(#cGlow1)"/>
+  <polyline points="526,222 560,222 572,210 572,184" fill="none" stroke="#ff007f" stroke-width="3" filter="url(#cGlow1)"/>
+
+  <!-- Header Badge -->
+  <circle class="dot" cx="34" cy="36" r="4.5" fill="#00f3ff" filter="url(#cGlow1)"/>
+  <text x="48" y="40" class="mono" font-size="11" fill="#00f3ff" letter-spacing="1.5">DEPLOYMENT // 01</text>
+  <rect x="444" y="23" width="106" height="22" rx="4" fill="#00f3ff" fill-opacity="0.1" stroke="#00f3ff" stroke-opacity="0.45"/>
+  <text x="497" y="38" text-anchor="middle" class="mono" font-size="10.5" fill="#00f3ff" font-weight="bold">100K+ ORDERS</text>
+
+  <!-- Project Title -->
+  <text x="30" y="78" class="sans" font-size="22" font-weight="800" fill="#f8fafc" letter-spacing="1.2">Target-SQL</text>
+  <line x1="30" y1="92" x2="550" y2="92" stroke="url(#accentCyan)" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- Description -->
+  <text x="30" y="118" class="mono" font-size="12.5" fill="#cbd5e1">Deep-dive SQL operational intelligence across 100,000+</text>
+  <text x="30" y="138" class="mono" font-size="12.5" fill="#cbd5e1">Target Brazil orders (2016–2018): pricing dynamics,</text>
+  <text x="30" y="158" class="mono" font-size="12.5" fill="#cbd5e1">freight &amp; delivery efficiency, and customer demographics.</text>
+
+  <!-- Tags -->
+  <rect x="30" y="180" width="64" height="24" rx="4" fill="#00f3ff" fill-opacity="0.12" stroke="#00f3ff" stroke-opacity="0.4"/>
+  <text x="62" y="196" text-anchor="middle" class="mono" font-size="11" fill="#00f3ff">SQL</text>
+
+  <rect x="104" y="180" width="128" height="24" rx="4" fill="#7b2cbf" fill-opacity="0.18" stroke="#bd00ff" stroke-opacity="0.45"/>
+  <text x="168" y="196" text-anchor="middle" class="mono" font-size="11" fill="#e9d5ff">E-COMMERCE BI</text>
+
+  <rect x="242" y="180" width="124" height="24" rx="4" fill="#ff007f" fill-opacity="0.12" stroke="#ff007f" stroke-opacity="0.4"/>
+  <text x="304" y="196" text-anchor="middle" class="mono" font-size="11" fill="#ff70a6">DATA ANALYTICS</text>
+
+  <text x="548" y="197" text-anchor="end" class="mono" font-size="12" fill="#00f3ff" font-weight="bold">OPEN REPO →</text>
+</svg>

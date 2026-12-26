@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="100%">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080914"/>
+      <stop offset="100%" stop-color="#0f0722"/>
+    </linearGradient>
+    <linearGradient id="barGradCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff"/>
+      <stop offset="100%" stop-color="#7b2cbf"/>
+    </linearGradient>
+    <linearGradient id="barGradPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b2cbf"/>
+      <stop offset="100%" stop-color="#ff007f"/>
+    </linearGradient>
+    <filter id="glowSm" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="gridSm" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00f3ff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace; }
+    .sans { font-family: 'Orbitron', 'Rajdhani', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .pulse-ring {
+      transform-origin: 1095px 72px;
+      animation: radarSpin 8s linear infinite;
+    }
+    .bar-glow {
+      animation: breathe 3s ease-in-out infinite alternate;
+    }
+    @keyframes radarSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes breathe {
+      0% { opacity: 0.82; }
+      100% { opacity: 1; }
+    }
+  </style>
+
+  <!-- LEFT PANEL: NEURAL SKILL MATRIX -->
+  <g>
+    <polygon points="22,12 574,12 588,26 588,326 574,338 22,338 10,326 10,26"
+             fill="url(#panelBg)" stroke="#00f3ff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <polygon points="22,12 574,12 588,26 588,326 574,338 22,338 10,326 10,26"
+             fill="url(#gridSm)"/>
+    <polyline points="10,48 10,26 22,12 58,12" fill="none" stroke="#00f3ff" stroke-width="3" filter="url(#glowSm)"/>
+    <polyline points="550,338 574,338 588,326 588,302" fill="none" stroke="#ff007f" stroke-width="3" filter="url(#glowSm)"/>
+
+    <text x="36" y="46" class="sans" font-size="16" font-weight="800" fill="#00f3ff" letter-spacing="2.5">
+      // NEURAL SKILL MATRIX
+    </text>
+    <line x1="36" y1="60" x2="556" y2="60" stroke="#00f3ff" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Skill 1 -->
+    <text x="36" y="92" class="mono" font-size="13" fill="#e2e8f0">SQL &amp; DATA ANALYTICS</text>
+    <text x="556" y="92" text-anchor="end" class="mono" font-size="13" fill="#00f3ff" font-weight="bold">94%</text>
+    <rect x="36" y="102" width="520" height="10" rx="5" fill="#161930"/>
+    <rect class="bar-glow" x="36" y="102" width="488" height="10" rx="5" fill="url(#barGradCyan)" filter="url(#glowSm)"/>
+
+    <!-- Skill 2 -->
+    <text x="36" y="144" class="mono" font-size="13" fill="#e2e8f0">TABLEAU &amp; BI VISUALIZATION</text>
+    <text x="556" y="144" text-anchor="end" class="mono" font-size="13" fill="#ff007f" font-weight="bold">90%</text>
+    <rect x="36" y="154" width="520" height="10" rx="5" fill="#161930"/>
+    <rect class="bar-glow" x="36" y="154" width="468" height="10" rx="5" fill="url(#barGradPink)" filter="url(#glowSm)"/>
+
+    <!-- Skill 3 -->
+    <text x="36" y="196" class="mono" font-size="13" fill="#e2e8f0">PYTHON, PANDAS &amp; MACHINE LEARNING</text>
+    <text x="556" y="196" text-anchor="end" class="mono" font-size="13" fill="#00f3ff" font-weight="bold">88%</text>
+    <rect x="36" y="206" width="520" height="10" rx="5" fill="#161930"/>
+    <rect class="bar-glow" x="36" y="206" width="457" height="10" rx="5" fill="url(#barGradCyan)" filter="url(#glowSm)"/>
+
+    <!-- Skill 4 -->
+    <text x="36" y="248" class="mono" font-size="13" fill="#e2e8f0">STATISTICAL MODELING &amp; E-COMMERCE EDA</text>
+    <text x="556" y="248" text-anchor="end" class="mono" font-size="13" fill="#ff007f" font-weight="bold">89%</text>
+    <rect x="36" y="258" width="520" height="10" rx="5" fill="#161930"/>
+    <rect class="bar-glow" x="36" y="258" width="462" height="10" rx="5" fill="url(#barGradPink)" filter="url(#glowSm)"/>
+
+    <!-- Skill 5 -->
+    <text x="36" y="300" class="mono" font-size="13" fill="#e2e8f0">GENAI, LLM PIPELINES &amp; RAG RESEARCH</text>
+    <text x="556" y="300" text-anchor="end" class="mono" font-size="13" fill="#00f3ff" font-weight="bold">84%</text>
+    <rect x="36" y="310" width="520" height="10" rx="5" fill="#161930"/>
+    <rect class="bar-glow" x="36" y="310" width="436" height="10" rx="5" fill="url(#barGradCyan)" filter="url(#glowSm)"/>
+  </g>
+
+  <!-- RIGHT PANEL: SYSTEM DOSSIER / TELEMETRY -->
+  <g>
+    <polygon points="626,12 1178,12 1190,26 1190,326 1178,338 626,338 612,326 612,26"
+             fill="url(#panelBg)" stroke="#ff007f" stroke-opacity="0.45" stroke-width="1.5"/>
+    <polygon points="626,12 1178,12 1190,26 1190,326 1178,338 626,338 612,326 612,26"
+             fill="url(#gridSm)"/>
+    <polyline points="612,48 612,26 626,12 662,12" fill="none" stroke="#ff007f" stroke-width="3" filter="url(#glowSm)"/>
+    <polyline points="1152,338 1178,338 1190,326 1190,302" fill="none" stroke="#00f3ff" stroke-width="3" filter="url(#glowSm)"/>
+
+    <text x="638" y="46" class="sans" font-size="16" font-weight="800" fill="#ff007f" letter-spacing="2.5">
+      // OPERATOR DOSSIER
+    </text>
+    <line x1="638" y1="60" x2="1030" y2="60" stroke="#ff007f" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- Animated Cyber Radar Ring -->
+    <circle cx="1095" cy="72" r="36" fill="none" stroke="#00f3ff" stroke-opacity="0.2" stroke-width="1.5"/>
+    <circle class="pulse-ring" cx="1095" cy="72" r="28" fill="none" stroke="#ff007f" stroke-dasharray="32 18 10 18" stroke-width="2" filter="url(#glowSm)"/>
+    <circle cx="1095" cy="72" r="5" fill="#00f3ff" filter="url(#glowSm)"/>
+
+    <!-- Terminal Readout Lines -->
+    <g class="mono" font-size="13.5">
+      <text x="638" y="96" fill="#94a3b8">$ whoami</text>
+      <text x="654" y="118" fill="#f8fafc" font-weight="bold">Saurabh Patil — Data Analyst &amp; Data Science Practitioner</text>
+
+      <text x="638" y="152" fill="#94a3b8">$ cat mission_directive.txt</text>
+      <text x="654" y="174" fill="#00f3ff">Transforming high-volume operational datasets into clear</text>
+      <text x="654" y="194" fill="#00f3ff">strategic intelligence, visual dashboards &amp; ML models.</text>
+
+      <text x="638" y="228" fill="#94a3b8">$ ls ./featured_deployments</text>
+      <rect x="638" y="242" width="520" height="36" rx="6" fill="#00f3ff" fill-opacity="0.06" stroke="#00f3ff" stroke-opacity="0.3"/>
+      <text x="652" y="265" fill="#e2e8f0" font-size="12.5">
+        <tspan fill="#00f3ff" font-weight="bold">[01]</tspan> Target-SQL — 100K+ Orders Brazilian Operations Analysis
+      </text>
+
+      <rect x="638" y="286" width="520" height="36" rx="6" fill="#ff007f" fill-opacity="0.06" stroke="#ff007f" stroke-opacity="0.3"/>
+      <text x="652" y="309" fill="#e2e8f0" font-size="12.5">
+        <tspan fill="#ff007f" font-weight="bold">[02]</tspan> Loylatics-Tableau — Retail Loyalty &amp; BI Executive Suite
+      </text>
+    </g>
+  </g>
+</svg>
