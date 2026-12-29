@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="100%">
+  <defs>
+    <linearGradient id="bentoBg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0d12"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
+    }
+  </style>
+
+  <!-- LEFT BENTO CARD: EXPERIENCE -->
+  <g>
+    <rect x="4" y="6" width="582" height="444" rx="14" fill="url(#bentoBg2)" stroke="#21262d" stroke-width="1.2"/>
+    <text x="34" y="44" class="sans" font-size="13" font-weight="600" fill="#64748b" letter-spacing="1.2">EXPERIENCE</text>
+    <line x1="34" y1="60" x2="556" y2="60" stroke="#1c2128" stroke-width="1"/>
+
+    <!-- Subtle Vertical Timeline Line -->
+    <line x1="42" y1="88" x2="42" y2="392" stroke="#21262d" stroke-width="1.5"/>
+
+    <!-- Role 1 -->
+    <circle cx="42" cy="88" r="4.5" fill="#38bdf8"/>
+    <text x="60" y="92" class="sans" font-size="14.5" font-weight="600" fill="#f8fafc">Zeal Networks SE</text>
+    <text x="556" y="92" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">Jul 2026 – Present</text>
+    <text x="60" y="111" class="sans" font-size="12.5" font-weight="500" fill="#38bdf8">Working Student: Data &amp; Analytics · Hamburg, Germany</text>
+    <text x="60" y="131" class="sans" font-size="12.5" fill="#94a3b8">• Production dbt staging &amp; mart models (ref, Jinja, incremental)</text>
+    <text x="60" y="149" class="sans" font-size="12.5" fill="#94a3b8">• dbt Semantic Layer KPI definitions &amp; metric governance</text>
+
+    <!-- Role 2 -->
+    <circle cx="42" cy="186" r="4" fill="#e2e8f0"/>
+    <text x="60" y="190" class="sans" font-size="14.5" font-weight="600" fill="#f8fafc">C5i.ai (Course5 Intelligence)</text>
+    <text x="556" y="190" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">Nov 2021 – Mar 2023</text>
+    <text x="60" y="209" class="sans" font-size="12.5" font-weight="500" fill="#cbd5e1">Analyst (Analytics Consulting) · Client Champion Award</text>
+    <text x="60" y="229" class="sans" font-size="12.5" fill="#94a3b8">• Executive Power BI (DAX/M-Query) for PG&amp;E US (+20% CSAT)</text>
+    <text x="60" y="247" class="sans" font-size="12.5" fill="#94a3b8">• Automated SPSS-to-Power BI pipeline (-40% reporting cycle)</text>
+
+    <!-- Role 3 -->
+    <circle cx="42" cy="284" r="4" fill="#64748b"/>
+    <text x="60" y="288" class="sans" font-size="14.5" font-weight="600" fill="#f8fafc">C5i.ai — Junior Analyst</text>
+    <text x="556" y="288" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">Aug 2020 – Nov 2021</text>
+    <text x="60" y="307" class="sans" font-size="12.5" font-weight="500" fill="#cbd5e1">Employee of the Quarter (Top 1 of 30+ Analysts)</text>
+    <text x="60" y="327" class="sans" font-size="12.5" fill="#94a3b8">• Power BI, Tableau &amp; BigQuery suites for Lenovo Global</text>
+    <text x="60" y="345" class="sans" font-size="12.5" fill="#94a3b8">• Unified 5+ marketing data sources across 50+ campaigns/qtr</text>
+
+    <!-- Leadership Sub-card -->
+    <circle cx="42" cy="392" r="3.5" fill="#64748b"/>
+    <rect x="60" y="368" width="496" height="62" rx="8" fill="#12161f" stroke="#1e2430" stroke-width="1"/>
+    <text x="76" y="391" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">Campus Ambassador · Frankfurt School (Sep 2025 – Present)</text>
+    <text x="76" y="411" class="sans" font-size="12" fill="#94a3b8">Former Regional Lead · Feeding India NGO (20+ volunteers, 350+ meals/day)</text>
+  </g>
+
+  <!-- RIGHT BENTO CARD: EDUCATION & CERTIFICATIONS -->
+  <g>
+    <rect x="614" y="6" width="582" height="444" rx="14" fill="url(#bentoBg2)" stroke="#21262d" stroke-width="1.2"/>
+    <text x="644" y="44" class="sans" font-size="13" font-weight="600" fill="#64748b" letter-spacing="1.2">EDUCATION &amp; CERTIFICATIONS</text>
+    <line x1="644" y1="60" x2="1166" y2="60" stroke="#1c2128" stroke-width="1"/>
+
+    <!-- Degree 1 -->
+    <rect x="644" y="76" width="522" height="100" rx="10" fill="#11151e" stroke="#21262d" stroke-width="1"/>
+    <text x="662" y="100" class="sans" font-size="14.5" font-weight="600" fill="#f8fafc">Frankfurt School of Finance &amp; Management</text>
+    <text x="1148" y="100" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">2025 – 2027</text>
+    <text x="662" y="120" class="sans" font-size="13" font-weight="500" fill="#38bdf8">M.Sc. in Financial Technology · Merit Scholarship</text>
+    <text x="662" y="140" class="sans" font-size="12" fill="#94a3b8">Concentration: Sustainable Finance &amp; ESG in Investing</text>
+    <text x="662" y="158" class="sans" font-size="12" fill="#64748b">Modules: Machine Learning, Neural Networks, Portfolio Management</text>
+
+    <!-- Degree 2 -->
+    <rect x="644" y="188" width="522" height="82" rx="10" fill="#11151e" stroke="#21262d" stroke-width="1"/>
+    <text x="662" y="212" class="sans" font-size="14.5" font-weight="600" fill="#f8fafc">Mumbai University</text>
+    <text x="1148" y="212" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">2015 – 2020</text>
+    <text x="662" y="232" class="sans" font-size="13" font-weight="500" fill="#cbd5e1">B.E. in Information Technology</text>
+    <text x="662" y="252" class="sans" font-size="12" fill="#94a3b8">Published Paper (IJRAR): Currency Denomination Detection via CV</text>
+
+    <!-- Certifications Header -->
+    <text x="644" y="298" class="sans" font-size="12" font-weight="600" fill="#64748b" letter-spacing="1.2">VERIFIED CREDENTIALS</text>
+
+    <!-- Cert 1 -->
+    <rect x="644" y="310" width="522" height="36" rx="8" fill="#11151e" stroke="#21262d" stroke-width="1"/>
+    <rect x="656" y="319" width="58" height="18" rx="4" fill="#192334"/>
+    <text x="685" y="332" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">PL-300</text>
+    <text x="726" y="333" class="sans" font-size="13" font-weight="500" fill="#e2e8f0">Microsoft Certified: Power BI Data Analyst Associate</text>
+
+    <!-- Cert 2 -->
+    <rect x="644" y="354" width="522" height="36" rx="8" fill="#11151e" stroke="#21262d" stroke-width="1"/>
+    <rect x="656" y="363" width="66" height="18" rx="4" fill="#192334"/>
+    <text x="689" y="376" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#cbd5e1">TDS-C01</text>
+    <text x="734" y="377" class="sans" font-size="13" font-weight="500" fill="#e2e8f0">Tableau Certified: Desktop Specialist</text>
+
+    <!-- Cert 3 -->
+    <rect x="644" y="398" width="522" height="36" rx="8" fill="#11151e" stroke="#21262d" stroke-width="1"/>
+    <rect x="656" y="407" width="58" height="18" rx="4" fill="#192334"/>
+    <text x="685" y="420" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94a3b8">BMC</text>
+    <text x="726" y="421" class="sans" font-size="13" font-weight="500" fill="#e2e8f0">Bloomberg Market Concepts &amp; Finance Fundamentals</text>
+  </g>
+</svg>

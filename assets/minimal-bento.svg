@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%">
+  <defs>
+    <linearGradient id="bentoBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0d12"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
+    }
+  </style>
+
+  <!-- LEFT BENTO CARD: CORE CAPABILITIES -->
+  <g>
+    <rect x="4" y="6" width="582" height="328" rx="14" fill="url(#bentoBg)" stroke="#21262d" stroke-width="1.2"/>
+    <text x="34" y="44" class="sans" font-size="13" font-weight="600" fill="#64748b" letter-spacing="1.2">CORE CAPABILITIES</text>
+    <line x1="34" y1="60" x2="556" y2="60" stroke="#1c2128" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <text x="34" y="92" class="sans" font-size="13.5" font-weight="500" fill="#e2e8f0">Business Intelligence (Power BI DAX · Tableau)</text>
+    <text x="556" y="92" text-anchor="end" class="mono" font-size="12" fill="#94a3b8">95%</text>
+    <rect x="34" y="103" width="522" height="6" rx="3" fill="#161b22"/>
+    <rect x="34" y="103" width="496" height="6" rx="3" fill="url(#accentBar)"/>
+
+    <!-- Row 2 -->
+    <text x="34" y="142" class="sans" font-size="13.5" font-weight="500" fill="#e2e8f0">SQL &amp; Cloud Warehouses (BigQuery · Snowflake · Redshift)</text>
+    <text x="556" y="142" text-anchor="end" class="mono" font-size="12" fill="#94a3b8">94%</text>
+    <rect x="34" y="153" width="522" height="6" rx="3" fill="#161b22"/>
+    <rect x="34" y="153" width="490" height="6" rx="3" fill="url(#accentBar)"/>
+
+    <!-- Row 3 -->
+    <text x="34" y="192" class="sans" font-size="13.5" font-weight="500" fill="#e2e8f0">Analytics Engineering (dbt · Jinja · Semantic Layer)</text>
+    <text x="556" y="192" text-anchor="end" class="mono" font-size="12" fill="#94a3b8">92%</text>
+    <rect x="34" y="203" width="522" height="6" rx="3" fill="#161b22"/>
+    <rect x="34" y="203" width="480" height="6" rx="3" fill="url(#accentBar)"/>
+
+    <!-- Row 4 -->
+    <text x="34" y="242" class="sans" font-size="13.5" font-weight="500" fill="#e2e8f0">Python, Machine Learning &amp; Statistical Analysis</text>
+    <text x="556" y="242" text-anchor="end" class="mono" font-size="12" fill="#94a3b8">88%</text>
+    <rect x="34" y="253" width="522" height="6" rx="3" fill="#161b22"/>
+    <rect x="34" y="253" width="459" height="6" rx="3" fill="url(#accentBar)"/>
+
+    <!-- Row 5 -->
+    <text x="34" y="292" class="sans" font-size="13.5" font-weight="500" fill="#e2e8f0">Financial Technology, Sustainable Finance &amp; ESG</text>
+    <text x="556" y="292" text-anchor="end" class="mono" font-size="12" fill="#94a3b8">87%</text>
+    <rect x="34" y="303" width="522" height="6" rx="3" fill="#161b22"/>
+    <rect x="34" y="303" width="454" height="6" rx="3" fill="url(#accentBar)"/>
+  </g>
+
+  <!-- RIGHT BENTO CARD: PROFILE OVERVIEW -->
+  <g>
+    <rect x="614" y="6" width="582" height="328" rx="14" fill="url(#bentoBg)" stroke="#21262d" stroke-width="1.2"/>
+    <text x="644" y="44" class="sans" font-size="13" font-weight="600" fill="#64748b" letter-spacing="1.2">AT A GLANCE</text>
+    <line x1="644" y1="60" x2="1166" y2="60" stroke="#1c2128" stroke-width="1"/>
+
+    <!-- Item 1 -->
+    <text x="644" y="92" class="sans" font-size="12" font-weight="500" fill="#64748b">CURRENT ROLE</text>
+    <text x="644" y="112" class="sans" font-size="14" font-weight="500" fill="#f8fafc">Working Student: Data &amp; Analytics · Zeal Networks SE</text>
+    <line x1="644" y1="127" x2="1166" y2="127" stroke="#161b22" stroke-width="1"/>
+
+    <!-- Item 2 -->
+    <text x="644" y="148" class="sans" font-size="12" font-weight="500" fill="#64748b">GRADUATE STUDY</text>
+    <text x="644" y="168" class="sans" font-size="14" font-weight="500" fill="#f8fafc">M.Sc. Financial Technology · Frankfurt School (Merit Scholar)</text>
+    <line x1="644" y1="183" x2="1166" y2="183" stroke="#161b22" stroke-width="1"/>
+
+    <!-- Item 3 -->
+    <text x="644" y="204" class="sans" font-size="12" font-weight="500" fill="#64748b">ANALYTICS CONSULTING</text>
+    <text x="644" y="224" class="sans" font-size="14" font-weight="500" fill="#f8fafc">Analyst @ C5i.ai · Fortune 500 BI (PG&amp;E US &amp; Lenovo Global)</text>
+    <line x1="644" y1="239" x2="1166" y2="239" stroke="#161b22" stroke-width="1"/>
+
+    <!-- Item 4 -->
+    <text x="644" y="260" class="sans" font-size="12" font-weight="500" fill="#64748b">HONORS &amp; AWARDS</text>
+    <text x="644" y="280" class="sans" font-size="14" font-weight="500" fill="#e2e8f0">Merit Scholarship · Client Champion · Employee of the Quarter</text>
+    <line x1="644" y1="295" x2="1166" y2="295" stroke="#161b22" stroke-width="1"/>
+
+    <!-- Item 5 -->
+    <text x="644" y="318" class="sans" font-size="12.5" font-weight="400" fill="#94a3b8">
+      <tspan fill="#64748b" font-weight="500">LANGUAGES   </tspan>English (Fluent) · German (B1) · Hindi · Marathi
+    </text>
+  </g>
+</svg>
