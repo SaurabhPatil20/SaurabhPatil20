@@ -1,4 +1,4 @@
-name: Generate Cyberpunk Contribution Snake
+name: Generate Minimal Dark Contribution Snake
 
 on:
   schedule:
@@ -17,12 +17,12 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate Cyberpunk Neon Snake SVG
+      - name: Generate Minimal Dark Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-cyberpunk.svg?palette=github-dark&color_snake=#00f3ff&color_dots=#101223,#2b1055,#7b2cbf,#ff007f,#00f3ff
+            dist/github-snake-minimal.svg?palette=github-dark&color_snake=#e2e8f0&color_dots=#161b22,#1e293b,#334155,#0284c7,#38bdf8
 
       - name: Push Snake Animation to output branch
         uses: crazy-max/ghaction-github-pages@v4
