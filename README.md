@@ -11,7 +11,10 @@
     <img src="https://img.shields.io/badge/LinkedIn-in%2Fsaurabhpatil20-161b22?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
   <a href="mailto:saurabhpatil350@gmail.com">
-    <img src="https://img.shields.io/badge/Email-saurabhpatil350%40gmail.com-161b22?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=e2e8f0" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-saurabhpatil350%40gmail.com-161b22?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=e2e8f0" alt="Gmail" />
+  </a>
+  <a href="mailto:saurabh.patil@fs-students.de">
+    <img src="./assets/badge-fs-email.svg" alt="FS Mail: saurabh.patil@fs-students.de" />
   </a>
   <img src="https://img.shields.io/badge/Location-Frankfurt_am_Main-161b22?style=for-the-badge&labelColor=0d1117&logo=googlemaps&logoColor=94a3b8" alt="Frankfurt am Main" />
 </p>
@@ -98,7 +101,11 @@
   </a>
   &nbsp;·&nbsp;
   <a href="mailto:saurabhpatil350@gmail.com">
-    <img src="https://img.shields.io/badge/saurabhpatil350%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=e2e8f0" alt="Email" />
+    <img src="https://img.shields.io/badge/saurabhpatil350%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=e2e8f0" alt="Gmail" />
+  </a>
+  &nbsp;·&nbsp;
+  <a href="mailto:saurabh.patil@fs-students.de">
+    <img src="./assets/badge-fs-footer.svg" alt="saurabh.patil@fs-students.de" />
   </a>
 </p>
 
