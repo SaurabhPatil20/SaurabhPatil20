@@ -1,132 +1,105 @@
 <div align="center">
 
-<!-- ⚡ CYBERPUNK / NEON GLOW ANIMATED HERO HUD ⚡ -->
-<img src="./assets/cyberpunk-hero.svg" alt="Saurabh Patil — Cyberpunk Neon HUD" width="100%" />
+<!-- SLEEK MINIMAL DARK HERO -->
+<img src="./assets/minimal-hero.svg" alt="Saurabh Patil — Analytics Engineering, BI & FinTech" width="100%" />
 
 <br/>
 
-<!-- 🔮 DYNAMIC TELEMETRY & CONNECT PILLS -->
+<!-- MONOCHROME / SUBTLE ACCENT CONNECT PILLS -->
 <p>
   <a href="https://www.linkedin.com/in/saurabhpatil20/">
-    <img src="https://img.shields.io/badge/LINKEDIN-SAURABH_PATIL-00f3ff?style=for-the-badge&labelColor=080914&logo=linkedin&logoColor=00f3ff" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-in%2Fsaurabhpatil20-161b22?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
   <a href="mailto:saurabhpatil350@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-SAURABHPATIL350%40GMAIL.COM-ff007f?style=for-the-badge&labelColor=080914&logo=gmail&logoColor=ff007f" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-saurabhpatil350%40gmail.com-161b22?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=e2e8f0" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/BASE-FRANKFURT_AM_MAIN%2C_DE-bd00ff?style=for-the-badge&labelColor=080914&logo=googlemaps&logoColor=00f3ff" alt="Frankfurt am Main" />
-  <a href="https://github.com/SaurabhPatil20?tab=repositories">
-    <img src="https://img.shields.io/github/followers/SaurabhPatil20?label=FOLLOWERS&style=for-the-badge&labelColor=080914&color=00f3ff&logo=github&logoColor=ff007f" alt="Followers" />
-  </a>
+  <img src="https://img.shields.io/badge/Location-Frankfurt_am_Main-161b22?style=for-the-badge&labelColor=0d1117&logo=googlemaps&logoColor=94a3b8" alt="Frankfurt am Main" />
 </p>
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="./assets/minimal-divider.svg" alt="divider" width="100%" />
 
 </div>
 
-<!-- 🧠 NEURAL SKILL MATRIX & OPERATOR DOSSIER -->
+<!-- CORE CAPABILITIES & PROFILE OVERVIEW BENTO -->
 <div align="center">
-  <img src="./assets/cyberpunk-telemetry.svg" alt="Neural Skill Matrix & Operator Dossier" width="100%" />
+  <img src="./assets/minimal-bento.svg" alt="Core Capabilities & Profile Overview" width="100%" />
 </div>
 
 <br/>
 
-<!-- 🏛️ CAREER EXPERIENCE, EDUCATION & CERTIFICATIONS HUD -->
+<!-- EXPERIENCE, EDUCATION & CERTIFICATIONS BENTO -->
 <div align="center">
-  <img src="./assets/cyberpunk-career-hud.svg" alt="Experience Log, Education & Verified Certifications" width="100%" />
+  <img src="./assets/minimal-experience.svg" alt="Experience, Education & Verified Certifications" width="100%" />
 </div>
 
 <br/>
 
-<!-- 🛠️ TECH ARSENAL & DATA STACK -->
+<!-- MONOCHROME TECH STACK -->
 <div align="center">
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="./assets/minimal-divider.svg" alt="divider" width="100%" />
 
-### `⚡ // TECH_ARSENAL`
-
-**ANALYTICS ENGINEERING & CLOUD DATA WAREHOUSES**
+#### Tech Stack & Tools
 
 <p>
-  <img src="https://img.shields.io/badge/dbt_(Data_Build_Tool)-00f3ff?style=for-the-badge&labelColor=080914&logo=dbt&logoColor=ff694b" alt="dbt" />
-  <img src="https://img.shields.io/badge/SQL-ff007f?style=for-the-badge&labelColor=080914&logo=postgresql&logoColor=ff007f" alt="SQL" />
-  <img src="https://img.shields.io/badge/Snowflake-00f3ff?style=for-the-badge&labelColor=080914&logo=snowflake&logoColor=00f3ff" alt="Snowflake" />
-  <img src="https://img.shields.io/badge/Google_BigQuery-bd00ff?style=for-the-badge&labelColor=080914&logo=googlebigquery&logoColor=00f3ff" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Amazon_Redshift-ff007f?style=for-the-badge&labelColor=080914&logo=amazonredshift&logoColor=ff007f" alt="Amazon Redshift" />
-  <img src="https://img.shields.io/badge/MySQL-00f3ff?style=for-the-badge&labelColor=080914&logo=mysql&logoColor=00f3ff" alt="MySQL" />
+  <img src="https://img.shields.io/badge/dbt-161b22?style=for-the-badge&logo=dbt&logoColor=38bdf8" alt="dbt" />
+  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=postgresql&logoColor=e2e8f0" alt="SQL" />
+  <img src="https://img.shields.io/badge/Snowflake-161b22?style=for-the-badge&logo=snowflake&logoColor=38bdf8" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/BigQuery-161b22?style=for-the-badge&logo=googlebigquery&logoColor=e2e8f0" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/Redshift-161b22?style=for-the-badge&logo=amazonredshift&logoColor=94a3b8" alt="Amazon Redshift" />
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=e2e8f0" alt="MySQL" />
 </p>
-
-**BUSINESS INTELLIGENCE & PRODUCT ANALYTICS**
 
 <p>
-  <img src="https://img.shields.io/badge/Power_BI_(PL--300)-00f3ff?style=for-the-badge&labelColor=080914&logo=powerbi&logoColor=00f3ff" alt="Power BI PL-300" />
-  <img src="https://img.shields.io/badge/DAX_%26_M--Query-bd00ff?style=for-the-badge&labelColor=080914&logo=microsoft&logoColor=00f3ff" alt="DAX & M-Query" />
-  <img src="https://img.shields.io/badge/Tableau_(TDS--C01)-ff007f?style=for-the-badge&labelColor=080914&logo=tableau&logoColor=ff007f" alt="Tableau TDS-C01" />
-  <img src="https://img.shields.io/badge/Amazon_QuickSight-00f3ff?style=for-the-badge&labelColor=080914&logo=amazonaws&logoColor=00f3ff" alt="Amazon QuickSight" />
-  <img src="https://img.shields.io/badge/Google_Analytics-ff007f?style=for-the-badge&labelColor=080914&logo=googleanalytics&logoColor=ff007f" alt="Google Analytics" />
-  <img src="https://img.shields.io/badge/Excel_Analytics-bd00ff?style=for-the-badge&labelColor=080914&logo=microsoftexcel&logoColor=bd00ff" alt="Excel" />
+  <img src="https://img.shields.io/badge/Power_BI_(PL--300)-161b22?style=for-the-badge&logo=powerbi&logoColor=38bdf8" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX_%26_M--Query-161b22?style=for-the-badge&logo=microsoft&logoColor=e2e8f0" alt="DAX & M-Query" />
+  <img src="https://img.shields.io/badge/Tableau_(TDS--C01)-161b22?style=for-the-badge&logo=tableau&logoColor=e2e8f0" alt="Tableau" />
+  <img src="https://img.shields.io/badge/QuickSight-161b22?style=for-the-badge&logo=amazonaws&logoColor=94a3b8" alt="Amazon QuickSight" />
+  <img src="https://img.shields.io/badge/Google_Analytics-161b22?style=for-the-badge&logo=googleanalytics&logoColor=e2e8f0" alt="Google Analytics" />
+  <img src="https://img.shields.io/badge/Excel-161b22?style=for-the-badge&logo=microsoftexcel&logoColor=94a3b8" alt="Excel" />
 </p>
-
-**DATA SCIENCE, ML & FINTECH**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-00f3ff?style=for-the-badge&labelColor=080914&logo=python&logoColor=00f3ff" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-bd00ff?style=for-the-badge&labelColor=080914&logo=pandas&logoColor=bd00ff" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-00f3ff?style=for-the-badge&labelColor=080914&logo=numpy&logoColor=00f3ff" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-ff007f?style=for-the-badge&labelColor=080914&logo=scikitlearn&logoColor=ff007f" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Bloomberg_BMC-00f3ff?style=for-the-badge&labelColor=080914&logo=sparkles&logoColor=00f3ff" alt="Bloomberg BMC" />
-  <img src="https://img.shields.io/badge/Git_%26_Jinja-ff007f?style=for-the-badge&labelColor=080914&logo=git&logoColor=ff007f" alt="Git & Jinja" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=38bdf8" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=e2e8f0" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=94a3b8" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=e2e8f0" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Bloomberg_BMC-161b22?style=for-the-badge&logo=sparkles&logoColor=38bdf8" alt="Bloomberg BMC" />
+  <img src="https://img.shields.io/badge/Git_%26_Jinja-161b22?style=for-the-badge&logo=git&logoColor=e2e8f0" alt="Git & Jinja" />
 </p>
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="./assets/minimal-divider.svg" alt="divider" width="100%" />
 
 </div>
 
-<!-- 📊 LIVE GITHUB TELEMETRY & GLOWING STATS -->
+<!-- ACTIVITY & TELEMETRY -->
 <div align="center">
 
-### `📊 // LIVE_TELEMETRY`
+#### Activity & Contributions
 
 <p>
-  <img height="175" src="https://streak-stats.demolab.com?user=SaurabhPatil20&background=080914&border=00f3ff&stroke=1e293b&ring=ff007f&fire=ff007f&currStreakNum=00f3ff&sideNums=00f3ff&currStreakLabel=e2e8f0&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="SaurabhPatil20 Neon Streak" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaurabhPatil20&theme=radical" alt="SaurabhPatil20 GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=SaurabhPatil20&background=0D1117&border=21262D&stroke=1C2128&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=94A3B8&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="GitHub Streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaurabhPatil20&theme=github_dark" alt="GitHub Stats" />
 </p>
 
 <p>
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaurabhPatil20&theme=radical" alt="SaurabhPatil20 Contribution Pulse" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaurabhPatil20&theme=github_dark" alt="Contribution Overview" />
 </p>
-
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
-
-</div>
-
-<!-- 🐍 AUTOMATED CYBERNETIC CONTRIBUTION SNAKE -->
-<div align="center">
-
-### `🐍 // NEURAL_CONTRIBUTION_GRID`
 
 <picture>
-  <img alt="Cyberpunk Neon Contribution Snake" src="https://raw.githubusercontent.com/SaurabhPatil20/SaurabhPatil20/output/github-snake-cyberpunk.svg" width="100%" />
+  <img alt="Contribution Grid" src="https://raw.githubusercontent.com/SaurabhPatil20/SaurabhPatil20/output/github-snake-minimal.svg" width="100%" />
 </picture>
 
-<br/>
-
-### `📡 // ESTABLISH_UPLINK`
+<img src="./assets/minimal-divider.svg" alt="divider" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/saurabhpatil20/">
-    <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-in%2Fsaurabhpatil20-00f3ff?style=for-the-badge&labelColor=080914&logo=linkedin&logoColor=00f3ff" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
+  &nbsp;·&nbsp;
   <a href="mailto:saurabhpatil350@gmail.com">
-    <img src="https://img.shields.io/badge/TRANSMIT_EMAIL-saurabhpatil350%40gmail.com-ff007f?style=for-the-badge&labelColor=080914&logo=gmail&logoColor=ff007f" alt="Send Email" />
-  </a>
-  <a href="https://github.com/SaurabhPatil20">
-    <img src="https://img.shields.io/badge/GITHUB-@SaurabhPatil20-bd00ff?style=for-the-badge&labelColor=080914&logo=github&logoColor=00f3ff" alt="GitHub" />
+    <img src="https://img.shields.io/badge/saurabhpatil350%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=e2e8f0" alt="Email" />
   </a>
 </p>
-
-<br/>
-
-<img src="https://img.shields.io/badge/SYS.STATUS-ALL_SYSTEMS_NOMINAL-00f3ff?style=flat-square&labelColor=080914" alt="System Nominal" />
-<img src="https://img.shields.io/badge/THEME-CYBERPUNK_NEON_HUD-ff007f?style=flat-square&labelColor=080914" alt="Theme" />
 
 </div>
